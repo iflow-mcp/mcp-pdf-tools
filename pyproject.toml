@@ -1,5 +1,5 @@
 [project]
-name = "mcp-pdf-tools"
+name = "iflow-mcp_mcp-pdf-tools"
 version = "0.1.0"
 description = "MCP server for PDF manipulation"
 requires-python = ">=3.10"
